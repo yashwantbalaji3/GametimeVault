@@ -1,0 +1,75 @@
+[
+  {
+    "sport": "baseball", "year": 2011, "brand": "Topps", "set_name": "Update",
+    "card_number": "US175", "player": "Mike Trout", "team": "Angels", "rookie": true,
+    "variations": [
+      {"parallel": "Base"},
+      {"parallel": "Gold /2011", "print_run": 2011},
+      {"parallel": "Black /60", "print_run": 60},
+      {"parallel": "Platinum /1", "print_run": 1}
+    ]
+  },
+  {
+    "sport": "baseball", "year": 2018, "brand": "Bowman", "set_name": "Chrome Prospects",
+    "card_number": "BCP25", "player": "Juan Soto", "team": "Nationals", "rookie": true,
+    "variations": [
+      {"parallel": "Base"},
+      {"parallel": "Refractor"},
+      {"parallel": "Gold Refractor /50", "print_run": 50},
+      {"parallel": "Superfractor /1", "print_run": 1}
+    ]
+  },
+  {
+    "sport": "football", "year": 2020, "brand": "Panini", "set_name": "Prizm",
+    "card_number": "316", "player": "Justin Herbert", "team": "Chargers", "rookie": true,
+    "variations": [
+      {"parallel": "Base"},
+      {"parallel": "Silver Prizm"},
+      {"parallel": "Orange Prizm"},
+      {"parallel": "Gold Prizm /10", "print_run": 10}
+    ]
+  },
+  {
+    "sport": "basketball", "year": 2018, "brand": "Panini", "set_name": "Prizm",
+    "card_number": "280", "player": "Luka Doncic", "team": "Mavericks", "rookie": true,
+    "variations": [
+      {"parallel": "Base"},
+      {"parallel": "Silver Prizm"},
+      {"parallel": "Red White Blue Prizm"},
+      {"parallel": "Gold Prizm /10", "print_run": 10}
+    ]
+  },
+  {
+    "sport": "basketball", "year": 2003, "brand": "Upper Deck", "set_name": "Exquisite Collection",
+    "card_number": "78", "player": "LeBron James", "team": "Cavaliers", "rookie": true,
+    "variations": [
+      {"parallel": "Rookie Patch Auto /99", "print_run": 99, "autograph": true, "relic": true}
+    ]
+  },
+  {
+    "sport": "hockey", "year": 2005, "brand": "Upper Deck", "set_name": "The Cup",
+    "card_number": "180", "player": "Sidney Crosby", "team": "Penguins", "rookie": true,
+    "variations": [
+      {"parallel": "Rookie Patch Auto /99", "print_run": 99, "autograph": true, "relic": true}
+    ]
+  },
+  {
+    "sport": "baseball", "year": 2026, "brand": "Topps", "set_name": "Chrome",
+    "card_number": "150", "player": "Paul Skenes", "team": "Pirates", "rookie": true,
+    "variations": [
+      {"parallel": "Base"},
+      {"parallel": "Refractor"},
+      {"parallel": "Gold Refractor /50", "print_run": 50}
+    ]
+  },
+  {
+    "sport": "baseball", "year": 2026, "brand": "Bowman", "set_name": "Chrome",
+    "card_number": "BCP1", "player": "Roki Sasaki", "team": "Dodgers", "rookie": false,
+    "variations": [
+      {"parallel": "Base"},
+      {"parallel": "Refractor"},
+      {"parallel": "Orange Refractor /25", "print_run": 25},
+      {"parallel": "Superfractor /1", "print_run": 1}
+    ]
+  }
+]
