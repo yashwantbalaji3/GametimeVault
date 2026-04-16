@@ -1,0 +1,79 @@
+[
+  {
+    "sport": "baseball", "brand": "Topps", "product": "Series 1", "year": 2026,
+    "release_date": "2026-02-11",
+    "rookie_class_score": 0.70, "product_tier": "flagship",
+    "checklist_url": null, "announcement_url": null,
+    "configurations": [
+      {"configuration": "hobby_box", "msrp_cents": 10000, "pack_count": 24, "cards_per_pack": 14},
+      {"configuration": "jumbo_box", "msrp_cents": 25000, "pack_count": 10, "cards_per_pack": 46},
+      {"configuration": "retail_blaster", "msrp_cents": 2999, "pack_count": 7, "cards_per_pack": 8}
+    ]
+  },
+  {
+    "sport": "baseball", "brand": "Topps", "product": "Chrome", "year": 2026,
+    "release_date": "2026-08-12",
+    "rookie_class_score": 0.78, "product_tier": "flagship",
+    "configurations": [
+      {"configuration": "fotl_box", "msrp_cents": 19999, "pack_count": 24, "cards_per_pack": 4},
+      {"configuration": "hobby_box", "msrp_cents": 13000, "pack_count": 24, "cards_per_pack": 4},
+      {"configuration": "jumbo_box", "msrp_cents": 25000, "pack_count": 8, "cards_per_pack": 13},
+      {"configuration": "mega_box", "msrp_cents": 3999, "pack_count": 7, "cards_per_pack": 8}
+    ]
+  },
+  {
+    "sport": "baseball", "brand": "Bowman", "product": "Chrome", "year": 2026,
+    "release_date": "2026-09-30",
+    "rookie_class_score": 0.85, "product_tier": "premium",
+    "configurations": [
+      {"configuration": "fotl_box", "msrp_cents": 19999, "pack_count": 12, "cards_per_pack": 5},
+      {"configuration": "hobby_box", "msrp_cents": 15000, "pack_count": 12, "cards_per_pack": 5}
+    ]
+  },
+  {
+    "sport": "basketball", "brand": "Panini", "product": "Prizm", "year": 2026,
+    "release_date": "2026-06-24",
+    "rookie_class_score": 0.82, "product_tier": "flagship",
+    "configurations": [
+      {"configuration": "hobby_box", "msrp_cents": 45000, "pack_count": 12, "cards_per_pack": 12},
+      {"configuration": "retail_blaster", "msrp_cents": 3499, "pack_count": 6, "cards_per_pack": 4},
+      {"configuration": "mega_box", "msrp_cents": 4999, "pack_count": 10, "cards_per_pack": 4},
+      {"configuration": "cello_box", "msrp_cents": 3999, "pack_count": 6, "cards_per_pack": 15}
+    ]
+  },
+  {
+    "sport": "football", "brand": "Panini", "product": "Prizm", "year": 2026,
+    "release_date": "2026-11-18",
+    "rookie_class_score": 0.65, "product_tier": "flagship",
+    "configurations": [
+      {"configuration": "hobby_box", "msrp_cents": 42000, "pack_count": 12, "cards_per_pack": 12},
+      {"configuration": "retail_blaster", "msrp_cents": 3499, "pack_count": 6, "cards_per_pack": 4},
+      {"configuration": "mega_box", "msrp_cents": 4999, "pack_count": 10, "cards_per_pack": 4}
+    ]
+  },
+  {
+    "sport": "football", "brand": "Panini", "product": "Select", "year": 2026,
+    "release_date": "2026-12-16",
+    "rookie_class_score": 0.65, "product_tier": "flagship",
+    "configurations": [
+      {"configuration": "hobby_box", "msrp_cents": 58000, "pack_count": 12, "cards_per_pack": 5},
+      {"configuration": "hanger_box", "msrp_cents": 2499, "pack_count": 1, "cards_per_pack": 20}
+    ]
+  },
+  {
+    "sport": "baseball", "brand": "Panini", "product": "National Treasures", "year": 2026,
+    "release_date": "2026-10-21",
+    "rookie_class_score": 0.70, "product_tier": "hi-end",
+    "configurations": [
+      {"configuration": "hobby_box", "msrp_cents": 750000, "pack_count": 1, "cards_per_pack": 8}
+    ]
+  },
+  {
+    "sport": "hockey", "brand": "Upper Deck", "product": "The Cup", "year": 2026,
+    "release_date": "2026-07-15",
+    "rookie_class_score": 0.72, "product_tier": "hi-end",
+    "configurations": [
+      {"configuration": "hobby_box", "msrp_cents": 600000, "pack_count": 1, "cards_per_pack": 6}
+    ]
+  }
+]
